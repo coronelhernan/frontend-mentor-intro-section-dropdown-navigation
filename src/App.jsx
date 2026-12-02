@@ -1,12 +1,12 @@
 import "./App.css";
+import Layout from "./components/Layout";
+import Hero from "./components/Hero";
 
 function App() {
   return (
-    <>
-      <h1>
-        Intro section with dropdown navigation
-      </h1>
-    </>
+    <Layout>
+      <Hero />
+    </Layout>
   );
 }
 
