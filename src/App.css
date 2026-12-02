@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+@theme {
+  --font-epilogue: "Epilogue", sans-serif;
+  --color-almost-white: #fafafa;
+  --color-almost-black: #141414;
+  --color-medium-gray: #686868;
+}
