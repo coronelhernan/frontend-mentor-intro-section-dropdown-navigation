@@ -41,7 +41,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [https://github.com/coronelhernan/frontend-mentor-intro-section-with-dropdown-navigation](https://github.com/coronelhernan/frontend-mentor-intro-section-dropdown-navigation)
-- Live Site URL: [https://intro-section-dropdown-navigation-xi.vercel.app/](https://intro-section-dropdown-navigation-xi.vercel.app/)
+- Live Site URL: [https://snap-coronelhernan.vercel.app](https://snap-coronelhernan.vercel.app/)
 
 ## My process
 
