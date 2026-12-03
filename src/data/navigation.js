@@ -1,6 +1,7 @@
 export const navigation = [
   {
     label: "Features",
+    align: "right",
     items: [
       { label: "Todo List", href: "#", icon: "/images/icon-todo.svg" },
       { label: "Calendar", href: "#", icon: "/images/icon-calendar.svg" },
@@ -10,6 +11,7 @@ export const navigation = [
   },
   {
     label: "Company",
+    align: "left",
     items: [
       { label: "History", href: "#" },
       { label: "Our Team", href: "#" },
