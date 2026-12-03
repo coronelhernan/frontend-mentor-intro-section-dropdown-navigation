@@ -7,3 +7,10 @@
   --color-medium-gray: #686868;
   --color-gray-text: #565656;
 }
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
