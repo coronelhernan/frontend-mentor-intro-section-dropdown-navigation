@@ -12,16 +12,16 @@ export default function Hero() {
       className="flex flex-col-reverse lg:flex-row lg:items-start lg:justify-between lg:gap-10 lg:px-10 lg:pt-12 lg:pb-12 xl:pl-[165px] xl:pr-[130px]"
     >
       {/* Bloque de texto */}
-      <div className="flex flex-col items-center px-4 pt-12 pb-10 text-center lg:items-start lg:px-0 lg:pt-22 lg:pb-0 lg:text-left">
+      <div className="flex flex-col items-center px-5 pt-12 pb-10 text-center lg:items-start lg:px-0 lg:pt-22 lg:pb-0 lg:text-left">
         <h1
           id="hero-title"
-          className="text-[40px] leading-none font-bold tracking-tight md:text-5xl lg:text-6xl xl:text-[80px]"
+          className="text-[40px] leading-none font-bold tracking-[-0.5px] md:text-5xl lg:text-6xl lg:tracking-tight xl:text-[80px]"
         >
           Make <br className="max-lg:hidden" />
           remote work
         </h1>
 
-        <p className="mt-6 max-w-[40ch] text-base text-gray-text md:max-w-[44ch] lg:mt-15 lg:text-lg xl:text-xl">
+        <p className="mt-6 text-lg text-gray-text md:max-w-[44ch] lg:mt-15 xl:text-xl">
           Get your team in sync, no matter your location. Streamline processes,
           create team rituals, and watch productivity soar.
         </p>
