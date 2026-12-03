@@ -1,6 +1,6 @@
 # Frontend Mentor - Solución de Intro section with dropdown navigation
 
-[English](./README.md) | **Español**
+[Ingles](./README.md) | **Español**
 
 Esta es mi solución al [desafío Intro section with dropdown navigation de Frontend Mentor](https://www.frontendmentor.io/challenges). Los desafíos de Frontend Mentor ayudan a mejorar tus habilidades de programación construyendo proyectos realistas.
 
