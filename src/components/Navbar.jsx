@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Menu from "./Menu";
+import DesktopNav from "./DesktopNav";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -34,7 +35,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav aria-label="Principal">
+    <nav aria-label="Principal" className="lg:ml-15 lg:flex-1">
       <button
         type="button"
         onClick={() => setIsOpen((open) => !open)}
@@ -51,6 +52,7 @@ export default function Navbar() {
       </button>
 
       <Menu id="mobile-menu" isOpen={isOpen} onClose={closeMenu} />
+      <DesktopNav />
     </nav>
   );
 }
