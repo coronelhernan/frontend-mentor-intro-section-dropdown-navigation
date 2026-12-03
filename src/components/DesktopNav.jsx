@@ -52,7 +52,7 @@ export default function DesktopNav() {
   const [openLabel, setOpenLabel] = useState(null);
   const linksRef = useRef(null);
 
-  // Cerrar con click afuera o con Escape
+  // Close with outside click or with Escape
   useEffect(() => {
     if (!openLabel) return;
 

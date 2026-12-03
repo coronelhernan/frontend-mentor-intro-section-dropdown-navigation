@@ -11,7 +11,7 @@ export default function Hero() {
       aria-labelledby="hero-title"
       className="flex flex-col-reverse lg:flex-row lg:items-start lg:justify-between lg:gap-10 lg:px-10 lg:pt-12 lg:pb-12 xl:pl-[165px] xl:pr-[130px]"
     >
-      {/* Bloque de texto */}
+      {/* Text block */}
       <div className="flex flex-col items-center px-5 pt-12 pb-10 text-center lg:items-start lg:px-0 lg:pt-22 lg:pb-0 lg:text-left">
         <h1
           id="hero-title"
@@ -45,7 +45,7 @@ export default function Hero() {
         </ul>
       </div>
 
-      {/* Ilustración */}
+      {/* Illustration */}
       <figure className="lg:shrink-0">
         <picture>
           <source

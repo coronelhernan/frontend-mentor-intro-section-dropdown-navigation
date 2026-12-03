@@ -6,7 +6,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const closeMenu = () => setIsOpen(false);
 
-  // Escape para cerrar + bloqueo de scroll mientras el menú está abierto
+  // Escape to close + scroll lock while menu is open
   useEffect(() => {
     if (!isOpen) return;
 
@@ -23,7 +23,7 @@ export default function Navbar() {
     };
   }, [isOpen]);
 
-  // Si se agranda la pantalla a desktop, cerramos el menú mobile
+  // If the screen is enlarged to desktop, we close the mobile menu
   useEffect(() => {
     const mql = window.matchMedia("(min-width: 1024px)");
     const onChange = (e) => {

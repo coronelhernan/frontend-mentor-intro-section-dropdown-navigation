@@ -45,7 +45,7 @@ function MenuDropdown({ label, items, onNavigate }) {
 export default function Menu({ id, isOpen, onClose }) {
   return (
     <>
-      {/* Fondo oscuro */}
+      {/* Dark background */}
       <div
         aria-hidden="true"
         onClick={onClose}
@@ -54,7 +54,7 @@ export default function Menu({ id, isOpen, onClose }) {
         }`}
       />
 
-      {/* Panel lateral */}
+      {/* Side panel */}
       <div
         id={id}
         className={`fixed inset-y-0 right-0 z-40 flex w-[64%] max-w-xs flex-col overflow-y-auto bg-almost-white px-6 pt-24 pb-10 transition-[transform,visibility] duration-300 lg:hidden ${
